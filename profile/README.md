@@ -43,6 +43,7 @@
 |:-:|---|---|:-:|
 | 🌐 | [**reelichat-site**](https://github.com/reelichat/reelichat-site) | The ReeliChat website: videos, live, chat, Creator Studio and the admin panel | ![PHP](https://img.shields.io/badge/PHP%208-777BB4?style=flat-square&logo=php&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white) |
 | 🤖 | [**reelichat-bot**](https://github.com/reelichat/reelichat-bot) | **Tetrimus**, our Discord bot: account linking, moderation tools and server partnerships | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![discord.py](https://img.shields.io/badge/discord.py-5865F2?style=flat-square&logo=discord&logoColor=white) |
+| 🎨 | [**reelichat-rendering-services**](https://github.com/reelichat/reelichat-rendering-services) | **ReeliChat Rendering Services**: Avatar Studio, our own 3D avatar creator and renderer | ![three.js](https://img.shields.io/badge/three.js-000000?style=flat-square&logo=threedotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
 
 > 🔒 These repositories are **private** and only visible to ReeliChat team members.
 
